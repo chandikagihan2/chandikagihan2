@@ -43,28 +43,19 @@
 
 ---
 
-<h2 align="center">🗓️ Working Days & Hours</h2>
+
+<h2 align="center">🎯 Career Focus</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Monday-Available-00C853?style=for-the-badge" alt="Monday"/>
-  <img src="https://img.shields.io/badge/Tuesday-Available-00C853?style=for-the-badge" alt="Tuesday"/>
-  <img src="https://img.shields.io/badge/Wednesday-Available-00C853?style=for-the-badge" alt="Wednesday"/>
-  <img src="https://img.shields.io/badge/Thursday-Available-00C853?style=for-the-badge" alt="Thursday"/>
-  <img src="https://img.shields.io/badge/Friday-Available-00C853?style=for-the-badge" alt="Friday"/>
-  <img src="https://img.shields.io/badge/Saturday-Available-00C853?style=for-the-badge" alt="Saturday"/>
-  <img src="https://img.shields.io/badge/Sunday-Available-00C853?style=for-the-badge" alt="Sunday"/>
+  <img src="https://img.shields.io/badge/Goal-Intern%20Software%20Engineer-00F0FF?style=for-the-badge" alt="Career Goal"/>
+  <img src="https://img.shields.io/badge/Focus-Software%20Development-7B61FF?style=for-the-badge" alt="Focus"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Working%20Hours-Flexible-00F0FF?style=for-the-badge" alt="Flexible working hours"/>
-  <img src="https://img.shields.io/badge/Time%20Zone-SLST%20UTC%2B05%3A30-7B61FF?style=for-the-badge" alt="Sri Lanka time zone"/>
+  Building strong programming fundamentals, developing practical projects,
+  and continuously improving my software engineering skills.
 </p>
 
-<p align="center">
-  <i>Available throughout the week with flexible working hours.</i>
-  <br/>
-  <sub>This is my general schedule, not a live availability tracker.</sub>
-</p>
 
 ---
 
@@ -90,10 +81,12 @@
 
 <h2 align="center">📊 GitHub Analytics</h2>
 
+
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=chandikagihan2&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chandikagihan2&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=chandikagihan2&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=chandikagihan2&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
 </p>
+
 
 <h3 align="center">🔥 Contribution Streak</h3>
 
@@ -101,10 +94,11 @@
   <img src="https://streak-stats.demolab.com?user=chandikagihan2&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Streak"/>
 </p>
 
+
 <h3 align="center">📈 Contribution Activity</h3>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=chandikagihan2&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Activity Graph"/>
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=chandikagihan2&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Activity Graph"/>
 </p>
 
 ---
